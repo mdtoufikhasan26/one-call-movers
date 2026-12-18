@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-blue: #1E25A6;
+    --brand-blue-dark: #151B7E;
+    --brand-orange: #E85D1A;
+    --brand-orange-hover: #D14E10;
+    --brand-yellow: #FACC15;
+    --brand-bg: #F5F5F7;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  html[dir="rtl"] {
+    font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
